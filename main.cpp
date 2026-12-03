@@ -22,18 +22,28 @@ void sort_small() {
     (void)values[0];
 }
 
+void midpoint_value() {
+    int a = 14, b = 30;
+    int mid = (a + b) / 2;
+    (void)mid;
+}
+
+void square_value() {
+    int x = 12;
+    int square = x * x;
+    (void)square;
+}
+
 extern "C" int cedar_boulder();
-extern "C" void golden_summit();
-extern "C" void bright_compass();
-extern "C" void prime_ember();
-extern "C" void subtle_thicket();
+extern "C" void prime_orbit();
+extern "C" void placid_spruce();
 
 int main() {
     integer_sqrt();
     sort_small();
-    golden_summit();
-    bright_compass();
-    prime_ember();
-    subtle_thicket();
+    midpoint_value();
+    square_value();
+    prime_orbit();
+    placid_spruce();
     return cedar_boulder();
 }
