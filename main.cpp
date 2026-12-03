@@ -1,23 +1,11 @@
 #include <string>
 #include <vector>
 
-void midpoint_value() {
-    int a = 14, b = 30;
-    int mid = (a + b) / 2;
-    (void)mid;
-}
-
 void integer_sqrt() {
     int n = 50;
     int root = 0;
     while ((root + 1) * (root + 1) <= n) root += 1;
     (void)root;
-}
-
-void square_value() {
-    int x = 12;
-    int square = x * x;
-    (void)square;
 }
 
 void sort_small() {
@@ -35,19 +23,17 @@ void sort_small() {
 }
 
 extern "C" int cedar_boulder();
-extern "C" void golden_marble();
-extern "C" void sable_meadow();
-extern "C" void serene_canyon();
-extern "C" void amber_spruce();
+extern "C" void golden_summit();
+extern "C" void bright_compass();
+extern "C" void prime_ember();
+extern "C" void subtle_thicket();
 
 int main() {
-    midpoint_value();
     integer_sqrt();
-    square_value();
     sort_small();
-    golden_marble();
-    sable_meadow();
-    serene_canyon();
-    amber_spruce();
+    golden_summit();
+    bright_compass();
+    prime_ember();
+    subtle_thicket();
     return cedar_boulder();
 }
